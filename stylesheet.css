@@ -1,0 +1,706 @@
+/* IMPORTACIÓN DE FUENTES */
+@import url('https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&display=swap');
+@font-face {
+    font-family: TAN-NIMBUS;
+    src: url(tipografias/tan-nimbus.otf);
+}
+
+:root {
+    --azul-ritual: #172a97;
+    --blanco-crema: #f6f7fd;
+    --blanco-puro: #ffffff;
+    --dorado-suave: #c4a484;
+    --sombra: rgba(0, 0, 0, 0.15);
+    --transicion: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lekton', sans-serif;
+    background-color: var(--blanco-puro);
+    color: #333;
+    overflow-x: hidden;
+}
+
+h2 {
+    font-family: 'TAN-NIMBUS';
+    text-decoration: none;
+    font-size: 36pt;
+}
+
+h3 {
+    font-family: 'Lekton';
+    font-size: 24pt;
+}
+
+h4 {
+    font-family: 'Lekton';
+}
+
+/* HEADER Y NAVEGACIÓN */
+.intro-header {
+    height: 90vh;
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('imagenes/coffee-to-go.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; 
+    z-index: 1; 
+}
+
+.img-logo-intro {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+}
+
+/* ESTILOS BASE DEL NAVBAR */
+header {
+    background-color: var(--azul-ritual);
+    position: sticky;
+    top: 0;
+    z-index: 9999; 
+    padding: 1rem 2rem;
+    width: 100%; 
+}
+
+#menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#barra li a {
+    color: var(--blanco-puro);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.ritual-section { background-color: var(--azul-ritual); padding: 100px 5%; }
+.ritual-container {
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px; align-items: center;
+}
+.ritual-title { color: var(--blanco-puro); font-size: 3rem; margin-bottom: 20px; }
+.ritual-visual img { width: 100%; border-radius: 10px; }
+.burbuja-gigante {
+    background-color: var(--azul-ritual); border: 3px solid var(--blanco-puro);
+    border-radius: 50%; padding: 40px; color: var(--blanco-puro); text-align: center;
+    max-width: 400px; margin: 20px auto;
+}
+.ritual-text { color: var(--blanco-puro); font-size: 1.1rem; line-height: 1.7; }
+.line-double { 
+    border-top: 1px solid var(--blanco-puro); 
+    border-bottom: 1px solid var(--blanco-puro); 
+    height: 6px; 
+    width: 100%; 
+    margin: 15px 0; 
+}
+
+
+/*  MÓVIL (Hasta 556px) */
+
+@media screen and (max-width: 556px) {
+    
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        height: 50px; 
+        padding: 0 5%;
+    }
+
+    .icono-png {
+        width: 40px; 
+        height: auto;
+        margin-left: 0px;
+    }
+
+    .btn-cerrar {
+        line-height: 70px; 
+        margin-top: -5px; 
+    }
+
+    .logo-pc { display: none; } 
+
+    #hamburguesa {
+        display: flex;
+        position: relative;
+        z-index: 1200;
+        height: 80px;
+    }
+
+    .btn-cerrar {
+        display: none;
+        font-size: 2.5rem;
+        color: white;
+    }
+
+    #barra {
+        display: none;
+        position: fixed;
+        top: 25px;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--azul-ritual);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .logo-mobile { display: block; margin-bottom: 20px; }
+    .img-logo-mobile { width: 200px; height: auto; }
+
+    #menu:target #barra { display: flex; }
+    #menu:target .btn-abrir { display: none; }
+    #menu:target .btn-cerrar { display: block; }
+
+    #c1:checked ~ .slider-container #card-2, #c2:checked ~ .slider-container #card-3,
+    #c3:checked ~ .slider-container #card-4, #c4:checked ~ .slider-container #card-5,
+    #c5:checked ~ .slider-container #card-6, #c6:checked ~ .slider-container #card-7,
+    #c7:checked ~ .slider-container #card-8, #c8:checked ~ .slider-container #card-9,
+    #c9:checked ~ .slider-container #card-1,
+    #c1:checked ~ .slider-container #card-9, #c2:checked ~ .slider-container #card-1,
+    #c3:checked ~ .slider-container #card-2, #c4:checked ~ .slider-container #card-3,
+    #c5:checked ~ .slider-container #card-4, #c6:checked ~ .slider-container #card-5,
+    #c7:checked ~ .slider-container #card-6, #c8:checked ~ .slider-container #card-7,
+    #c9:checked ~ .slider-container #card-8 {
+        opacity: 0 !important; 
+        pointer-events: none;
+        transform: scale(0.8) translateX(0) !important; 
+    }
+
+    .dots-nav label {
+        width: 20px; 
+        height: 20px;
+    }
+
+    .flechas-mobile {
+        display: flex;
+        justify-content: space-between;
+        width: 110%; 
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none; 
+    }
+
+    .flecha-prev, .flecha-next {
+        pointer-events: auto; 
+        background-color: var(--azul-ritual);
+        color: var(--blanco-puro);
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        cursor: pointer;
+    }
+
+    .flecha-prev { margin-left: 10px; }
+    .flecha-next { margin-right: 10px; }
+
+    .ritual-col-der {
+        margin-top: -50px; 
+        z-index: 10;  
+    }
+
+    .ritual-top-right {
+        height: auto;
+        margin-bottom: 20px;
+        justify-content: center;
+    }
+
+    .burbuja-gigante {
+        position: relative; 
+        bottom: 0;
+        right: 0;
+        width: 90%; 
+        padding: 25px 20px; 
+        border-radius: 20px;
+        margin-bottom: 30px;
+    }
+    
+    .burbuja-gigante::before {
+        top: -15px; 
+        bottom: auto;
+        left: 50%;
+        transform: translateX(-50%) rotate(135deg); 
+    }
+
+    .contenedor-motivos {
+        grid-template-columns: 1fr; 
+        max-width: 100%; 
+        gap: 25px;       
+    }
+
+    .contenedor-motivos > div {
+        padding: 50px 30px; 
+        min-height: auto; 
+    }
+
+    .img-taza-propuesta {
+        position: relative;
+        display: block;
+        margin: 0px auto 20px auto; 
+        width: 100px; 
+        right: auto;
+        top: auto;
+        transform: none;
+        z-index: 10;
+    }
+}
+
+/* TABLET (557px a 990px) */
+
+@media screen and (min-width: 557px) {
+    header {
+        flex-direction: column; 
+        text-align: center;
+        padding: 1.5rem 0;
+    }
+
+    #menu {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    #hamburguesa, .logo-mobile {
+        display: none;
+    }
+
+    #barra {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+    }
+
+    .img-logo-nav {
+        height: 60px;
+        width: auto;
+    }
+}
+
+/* PC (991px en adelante) */
+
+@media screen and (min-width: 991px) {
+
+    /* HEADER Y NAVEGACIÓN */
+    .intro-header {
+        height: 90vh;
+        background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('imagenes/coffee-to-go.jpg');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative; 
+        z-index: 1; 
+    }
+
+    .img-logo-intro {
+        max-width: 600px;
+        width: 100%;
+        height: auto;
+    }
+
+    /* ESTILOS BASE DEL NAVBAR */
+    header {
+        background-color: var(--azul-ritual);
+        position: sticky;
+        top: 0;
+        z-index: 9999; 
+        padding: 1rem 2rem;
+        width: 100%;
+        height: 70px;
+        flex-direction: row;
+    }
+
+    #menu {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #barra {
+        justify-content: flex-end;
+        gap: 2.5rem;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    #barra li a {
+        color: var(--blanco-puro);
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+    }
+
+    .img-logo-nav {
+        height: 85px;
+        margin-top: -20px;
+    }
+
+    /* SECCIÓN PRODUCTOS (CARRUSEL) */
+    .carousel-section {
+        padding: 100px 0;
+        background-color: var(--blanco-puro);
+        text-align: center;
+    }
+
+    .carousel-section h2 {
+        color: var(--azul-ritual);
+        margin-bottom: 40px;
+    }
+
+    input[type="radio"] { display: none; }
+
+    .slider-container {
+        position: relative;
+        width: 100%;
+        max-width: 1200px;
+        height: 550px;
+        margin: 0 auto;
+        perspective: 1200px;
+    }
+
+    .cards-wrapper {
+        position: relative;
+        width: 100%;
+        height: 100%;
+    }
+
+    /* ESTILO DE LAS TARJETAS */
+    .card {
+        position: absolute;
+        width: 340px;
+        left: 50%;
+        top: 50%;
+        margin-left: -170px;
+        margin-top: -240px;
+        background: var(--blanco-crema);
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 30px var(--sombra);
+        transition: var(--transicion);
+        text-align: center;
+        opacity: 0;
+        pointer-events: none;
+        transform: scale(0.5) translateX(0);
+    }
+
+    .card img {
+        width: 100%;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .card h3 {
+        color: var(--azul-ritual);
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        color: var(--azul-ritual);
+        display: -webkit-box;
+        -webkit-line-clamp: 5;
+        line-clamp: 5;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .label-cubierta {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    /* CENTRAL */
+    #c1:checked ~ .slider-container #card-1,
+    #c2:checked ~ .slider-container #card-2,
+    #c3:checked ~ .slider-container #card-3,
+    #c4:checked ~ .slider-container #card-4,
+    #c5:checked ~ .slider-container #card-5,
+    #c6:checked ~ .slider-container #card-6,
+    #c7:checked ~ .slider-container #card-7,
+    #c8:checked ~ .slider-container #card-8,
+    #c9:checked ~ .slider-container #card-9 {
+        opacity: 1;
+        transform: scale(1.1) translateX(0);
+        z-index: 5;
+        pointer-events: auto;
+    }
+
+    /* DERECHA (SIGUIENTE) */
+    #c1:checked ~ .slider-container #card-2, #c2:checked ~ .slider-container #card-3,
+    #c3:checked ~ .slider-container #card-4, #c4:checked ~ .slider-container #card-5,
+    #c5:checked ~ .slider-container #card-6, #c6:checked ~ .slider-container #card-7,
+    #c7:checked ~ .slider-container #card-8, #c8:checked ~ .slider-container #card-9,
+    #c9:checked ~ .slider-container #card-1 {
+        opacity: 0.4;
+        transform: scale(0.85) translateX(110%);
+        z-index: 3;
+        pointer-events: auto;
+    }
+
+    /* IZQUIERDA (ANTERIOR) */
+    #c1:checked ~ .slider-container #card-9, #c2:checked ~ .slider-container #card-1,
+    #c3:checked ~ .slider-container #card-2, #c4:checked ~ .slider-container #card-3,
+    #c5:checked ~ .slider-container #card-4, #c6:checked ~ .slider-container #card-5,
+    #c7:checked ~ .slider-container #card-6, #c8:checked ~ .slider-container #card-7,
+    #c9:checked ~ .slider-container #card-8 {
+        opacity: 0.4;
+        transform: scale(0.85) translateX(-110%);
+        z-index: 3;
+        pointer-events: auto;
+    }
+
+    /* DOTS NAVEGACIÓN */
+    .dots-nav {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .dots-nav label {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: var(--dorado-suave);
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    #c1:checked ~ .dots-nav label[for="c1"], #c2:checked ~ .dots-nav label[for="c2"],
+    #c3:checked ~ .dots-nav label[for="c3"], #c4:checked ~ .dots-nav label[for="c4"],
+    #c5:checked ~ .dots-nav label[for="c5"], #c6:checked ~ .dots-nav label[for="c6"],
+    #c7:checked ~ .dots-nav label[for="c7"], #c8:checked ~ .dots-nav label[for="c8"],
+    #c9:checked ~ .dots-nav label[for="c9"] {
+        background-color: var(--azul-ritual);
+        width: 30px;
+        border-radius: 10px;
+    }
+
+    .flechas-mobile {
+        display: none; 
+    }
+
+    .ritual-section {
+        background-color: #172a97; 
+        padding: 120px 20px 80px 20px;
+        overflow: visible; 
+    }
+
+
+    .ritual-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+    }
+
+
+    .ritual-col-izq {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .ritual-title {
+        color: #ffffff;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+
+    .ritual-visual img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 4px;
+    }
+
+
+    .ritual-col-der {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .ritual-top-right {
+        position: relative;
+        height: 140px; 
+        display: flex;
+        align-items: center;
+    }
+
+    .burbuja-gigante {
+        position: absolute;
+        bottom: 20px; 
+        right: -30px; 
+        width: 440px; 
+        background-color: #172a97; 
+        border: 3px solid #ffffff; 
+        border-radius: 50%; 
+        padding: 60px 45px;
+        text-align: center;
+        z-index: 10; 
+        
+        color: #ffffff;
+        font-family: 'Roboto Mono', monospace;
+        font-size: 0.9rem;
+        line-height: 1.7;
+    }
+
+    .burbuja-gigante::before {
+        content: "";
+        position: absolute;
+        bottom: -20px; 
+        left: 20%; 
+        width: 50px;
+        height: 50px;
+        background-color: #172a97; 
+        border-bottom: 3px solid #ffffff;
+        border-left: 3px solid #ffffff;
+        border-bottom-left-radius: 60px; 
+        z-index: -1; 
+        transform: rotate(-15deg); 
+    }
+
+    .ritual-text {
+        color: #ffffff; 
+        font-size: 1.05rem;
+        line-height: 1.8;
+    }
+
+    .ritual-text p {
+        margin-bottom: 25px;
+    }
+
+    .line-double {
+        border-top: 1px solid #ffffff;
+        border-bottom: 1px solid #ffffff;
+        height: 6px; 
+        width: 100%;
+    }
+
+    .bottom-line { margin-top: 10px; }
+
+    .brand-name {
+        font-family: 'TAN-NIMBUS';
+        }
+
+    #nuestra-propuesta {
+        position: relative;
+        padding: 80px 5%;
+        overflow: hidden; 
+        background-color: #f6f7fd;
+    }
+
+    #nuestra-propuesta h2 {
+        color: #172a97;
+        padding-bottom: 30px;
+    }
+
+    #nuestra-propuesta .propuesta p {
+        font-size: 15pt;
+        color: #172a97;
+    }
+
+    .propuesta, .elegirnos {
+        padding-right: 35%; 
+        margin-bottom: 40px;
+    }
+
+    .elegirnos h3 {
+        color: #172a97;
+    }
+
+    .img-taza-propuesta {
+        position: absolute;
+        right: 5%;
+        top: 55%; 
+        transform: translateY(-50%); 
+        width: 450px;
+        height: auto;
+        z-index: 5; 
+        pointer-events: none; 
+        filter: drop-shadow(0 15px 30px rgba(0,0,0,0.2));
+    }
+
+    .contenedor-motivos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        margin-top: 40px;
+        max-width: 650px;
+    }
+
+    .contenedor-motivos > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: left;
+        
+        padding: 40px 20px;
+        background-color: #172a97; 
+        border-radius: 15px;
+        min-height: 300px; 
+    }
+
+    .contenedor-motivos img {
+        width: 200px; 
+        margin-bottom: 20px;
+    }
+
+
+    .contenedor-motivos h3, h4 {
+        font-size: 24px;
+        margin-bottom: 12px;
+        color: #f6f7fd
+    }
+
+
+    .contenedor-motivos p {
+        font-size: 12pt;
+        line-height: 1.6;
+        color: #ffffff;
+        opacity: .85;
+    }
+    
+}
+
+
+

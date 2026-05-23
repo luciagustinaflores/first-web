@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hay Café</title>
+    <link rel="stylesheet" href="stylesheet2.css">
+</head>
+<body>
+    <nav id="menu">
+            <ul id="hamburguesa">
+                <li>
+                    <a href="#menu" class="btn-abrir">
+                        <img src="imagenes/menu-icono.png" alt="Abrir" class="icono-png">
+                    </a>
+                </li>
+                <li><a href="#" class="btn-cerrar">&times;</a></li>
+            </ul>
+
+            <ul id="barra">
+                <li class="logo-mobile">
+                    <img src="imagenes/logo-navbar.png" alt="Hay Café" class="img-logo-mobile">
+                </li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#ritual">Ritual</a></li>
+                <li><a href="#nuestra-propuesta">Propuesta</a></li>
+                <li><a href="#opiniones">Opiniones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    <header>
+        <div id="inicio" class="intro-header">
+            <h1 id="logo-intro">Hay Café</h1>
+        </div>
+    </header>
+
+    <main id="productos" class="carousel-section">
+        <h2>Productos Destacados</h2>
+
+        <input type="radio" name="coffee" id="c1" checked>
+        <input type="radio" name="coffee" id="c2">
+        <input type="radio" name="coffee" id="c3">
+        <input type="radio" name="coffee" id="c4">
+        <input type="radio" name="coffee" id="c5">
+        <input type="radio" name="coffee" id="c6">
+        <input type="radio" name="coffee" id="c7">
+        <input type="radio" name="coffee" id="c8">
+        <input type="radio" name="coffee" id="c9">
+
+        <div class="slider-container">
+            <div class="cards-wrapper">
+                <article class="card" id="card-1">
+                    <label for="c1" class="label-cubierta"></label>
+                    <img src="imagenes/latte.png" alt="Café latte">
+                    <h3>Latte</h3>
+                    <p>Bebida de café de origen italiano elaborada con espresso y leche al vapor.</p>
+                </article>
+
+                <article class="card" id="card-2">
+                    <label for="c2" class="label-cubierta"></label>
+                    <img src="imagenes/capuccino.png" alt="Capuccino">
+                    <h3>Capuccino</h3>
+                    <p>Bebida preparada con café expreso y leche montada con vapor para darle cremosidad.</p>
+                </article>
+
+                <article class="card" id="card-3">
+                    <label for="c3" class="label-cubierta"></label>
+                    <img src="imagenes/espresso.png" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>Se caracteriza por su rápida preparación a alta presión y un sabor concentrado.</p>
+                </article>
+
+                <article class="card" id="card-4">
+                    <label for="c4" class="label-cubierta"></label>
+                    <img src="imagenes/mocca.png" alt="Mocca">
+                    <h3>Mocca</h3>
+                    <p>Variante que combina espresso con leche vaporizada y el añadido de chocolate.</p>
+                </article>
+
+                <article class="card" id="card-5">
+                    <label for="c5" class="label-cubierta"></label>
+                    <img src="imagenes/macchiato.png" alt="Macchiato">
+                    <h3>Macchiato</h3>
+                    <p>Espresso con una pequeña cantidad de leche caliente y espuma para suavizar la intensidad.</p>
+                </article>
+
+                <article class="card" id="card-6">
+                    <label for="c6" class="label-cubierta"></label>
+                    <img src="imagenes/copas-de-crema.jpg" alt="Copa de café">
+                    <h3>Copa de café y crema</h3>
+                    <p>Una adaptación de una receta clásica; la mítica copa de chocolate ahora es de café.</p>
+                </article>
+
+                <article class="card" id="card-7">
+                    <label for="c7" class="label-cubierta"></label>
+                    <img src="imagenes/Tiramisu.jpg" alt="Tiramisú">
+                    <h3>Tiramisú</h3>
+                    <p>Postre italiano que combina café, cacao puro y una crema ligera y delicada.</p>
+                </article>
+
+                <article class="card" id="card-8">
+                    <label for="c8" class="label-cubierta"></label>
+                    <img src="imagenes/panna-cotta.jpg" alt="Panna cotta">
+                    <h3>Panna cotta</h3>
+                    <p>Postre típico del Piamonte, preparado sin horno ni huevos y aromatizado con espresso.</p>
+                </article>
+
+                <article class="card" id="card-9">
+                    <label for="c9" class="label-cubierta"></label>
+                    <img src="imagenes/cremoso-cafe.jpg" alt="Cremoso de café">
+                    <h3>Cremoso de café</h3>
+                    <p>Postre fresquito y chocolatoso pensado para ser ligero y bajo en calorías.</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="dots-nav">
+            <label for="c1"></label><label for="c2"></label><label for="c3"></label>
+            <label for="c4"></label><label for="c5"></label><label for="c6"></label>
+            <label for="c7"></label><label for="c8"></label><label for="c9"></label>
+        </div>
+    </main>
+
+    <section id="ritual" class="ritual-section">
+        <div class="ritual-container">
+            <div class="ritual-col-izq">
+                <h2 class="ritual-title">El café como ritual diario</h2>
+                <div class="ritual-visual">
+                    <img src="imagenes/barista-cafe.jpg.webp" alt="Barista vertiendo leche">
+                </div>
+                <div class="line-double bottom-line"></div>
+            </div>
+
+            <div class="ritual-col-der">
+                <div class="ritual-top-right">
+                    <div class="line-double top-line"></div>
+                    <div class="burbuja-gigante">
+                        <p>En <span class="brand-name">hay café</span> te esperamos con café al paso, rápido y con toda la calidad. Distintas opciones, aromas que te invitan a frenar un segundo y ese primer sorbo que te cambia el día</p>
+                    </div>
+                </div>
+
+                <div class="ritual-text">
+                    <p>La cultura del café es mucho más que una bebida: es un <strong>ritual diario</strong> que acompaña momentos de pausa, trabajo y encuentro.</p>
+                    <p>Es la primera taza que arranca el día, la charla improvisada o el descanso de la rutina. Las cafeterías se volvieron puntos de encuentro donde la gente se cruza unos minutos y sigue.</p>
+                    <p>Hoy también se valora la calidad, el origen y la experiencia. No es solo café, es el momento que lo rodea.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nuestra-propuesta">
+        <img src="imagenes/taza-cafe-cenital.png" alt="Taza de Hay Café" class="img-taza-propuesta">
+
+        <div class="propuesta">
+            <h2>Nuestra Propuesta</h2>
+            <p>
+                Ofrecemos bebidas preparadas con dedicación, pensadas para quienes valoran tanto el 
+                sabor como el tiempo. Nuestra propuesta combina opciones clásicas y actuales, ideales 
+                para disfrutar al paso sin perder calidad ni calidez. 
+            </p>
+        </div>
+        <div class="elegirnos">
+            <h3>Por qué elegirnos?</h3>
+            <div class="contenedor-motivos">
+                <div class="rapido">
+                    <img src="imagenes/motivo-rapido.png" alt="Rápido para llevar">
+                    <h4>Rápido para llevar</h4>
+                    <p>Ideal para seguir tu día sin frenar de más.</p>
+                </div>
+                <div class="calidad">
+                    <img src="imagenes/motivo-calidad.png" alt="Calidad Premium">
+                    <h4>Calidad Premium</h4>
+                    <p>Ideal para seguir tu día sin frenar de más.</p>
+                </div>
+                <div class="variedad">
+                    <img src="imagenes/motivo-variedad.png" alt="Amplia variedad">
+                    <h4>Amplia variedad</h4>
+                    <p>Desde un clásico café frío hasta alternativas más suaves.</p>
+                </div>
+                <div class="pausa">
+                    <img src="imagenes/motivo-pausa.png" alt="Pausa">
+                    <h4>Una pausa que suma</h4>
+                    <p>No es solo café, es el momento que te regalás.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="opiniones">
+        <h2>Dicen de Nosotros</h2>
+        <p>Opiniones destacadas de nuestros queridos clientes</p>
+        <article id="comentarios">
+            <p>“El mejor café para arrancar el día.”</p>
+            <p>“Rápido, rico y siempre impecable.”</p>
+            <p>“Mi parada fija antes de cursar o trabajar.”</p>
+        </article>
+    </section>
+
+    <section id="contacto">
+        <div class="contacto-contenedor-container">
+            <h2>Contacto</h2>
+            <div class="contacto-layout">
+                <div class="rrss-mapa-container">
+
+                    <address class="redes-sociales">
+                        <a href="https://www.instagram.com/hay_cafe/" target="_blank">
+                            <img src="imagenes/icono-instagram.png" alt="icono del logo de Instagram">
+                        </a>
+                        <a href="mailto:haycafe_shop@gmail.com">
+                            <img src="imagenes/icono-mail.png" alt="icono referente al mail o correo electrónico">
+                        </a>
+                    </address>
+
+                    <iframe class="mapa" src="https://www.google.com/maps?q=Av.+Corrientes+2037,+CABA,+Buenos+Aires&output=embed" loading="lazy">
+                    </iframe>
+
+                </div>
+
+                <div class="contacto-grid">
+                    <form class="formulario-fijo" action="#" method="post">
+                        <label>Nombre*</label>
+                        <input type="text" name="nombre" required>
+                        <label>Email*</label>
+                        <input type="email" name="email" required>
+
+                        <label>Asunto</label>
+                        <input type="text" name="asunto" required>
+
+                        <label>Mensaje*</label>
+                        <textarea name="mensaje" required></textarea>
+
+                        <input type="submit" class="btn-enviar" value="Enviar">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="btn-arriba">
+        <a href="#inicio" id="btn-top" title="Volver al inicio">
+        <img src="imagenes/flehca.png" alt="Subir"> </a>
+    </div>
+
+    <footer class="footer">
+        <p>® <span class="footer-brand">hay café</span>  -   2026</p> 
+    </footer>
+</body>
+</html>
